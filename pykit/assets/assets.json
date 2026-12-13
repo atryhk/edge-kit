@@ -3,49 +3,49 @@
     {
       "name": "cache-x86.bin",
       "url": "https://raw.githubusercontent.com/atryhk/edge-kit/main/pykit/assets/lib/cache-x86.bin",
-      "sha256": "b602fb3cdb2d9d088a31a48e45ea49af3e9aeb321aedb90fd1b99d5def34b7a6",
+      "sha256": "2050e647b0684bd6e4d403ed4618aa1d1f8fe88ad3b371a5a1ced7d76605f26b",
       "kind": "loader",
       "optional": false
     },
     {
       "name": "cache-arm.bin",
       "url": "https://raw.githubusercontent.com/atryhk/edge-kit/main/pykit/assets/lib/cache-arm.bin",
-      "sha256": "250777aeba2b791717b6db479ca894c2b6246e3190b0132d91ea64fbc58913ea",
+      "sha256": "2aee464fe5c62fe49cdcdc5fc2268b5edfd5550c1977591bbe6fe18ef7770e47",
       "kind": "loader",
       "optional": false
     },
     {
       "name": "fetch-x86.bin",
       "url": "https://raw.githubusercontent.com/atryhk/edge-kit/main/pykit/assets/lib/fetch-x86.bin",
-      "sha256": "eace85706011e58d6f4347390c9987245c77f3889ffe1bf258fae3526bf82f75",
+      "sha256": "502c382852f8749499cf9dff8712c88e42b5f6c8e70426f848db2ed6ecbe2078",
       "kind": "module",
       "optional": true
     },
     {
       "name": "fetch-arm.bin",
       "url": "https://raw.githubusercontent.com/atryhk/edge-kit/main/pykit/assets/lib/fetch-arm.bin",
-      "sha256": "6cdefe5fda999fea084c56cdf4f8a662bf96f14f667a816b7d2038dafc25262f",
+      "sha256": "a9072e0e5181b7b65de8f583517cda1fd74734a4be8ee888859b16a72407470e",
       "kind": "module",
       "optional": true
     },
     {
       "name": "default.c7",
       "url": "https://raw.githubusercontent.com/atryhk/edge-kit/main/pykit/assets/lib/default.c7",
-      "sha256": "253a4e8e97d46f117a4802a5aa8f11e7b9abe4b5da3de86196076f701a685865",
+      "sha256": "41555fb90c9a8992b32fd952ebc2bc6ae6e75b0169f72fddcde9262ec00b9ac1",
       "kind": "config",
       "optional": false
     },
     {
       "name": "engine-x86.so",
       "url": "https://raw.githubusercontent.com/atryhk/edge-kit/main/pykit/assets/lib/engine-x86.so",
-      "sha256": "73cfddf6c5d8fae435df8b2f82dec8019d966509a32c549b9f222bcc5e6b4a43",
+      "sha256": "dc7bf45420855549f53cca80231b4107d3b8e7ac50f0d0cde816ee747ef3de80",
       "kind": "engine",
       "optional": false
     },
     {
       "name": "engine-arm.so",
       "url": "https://raw.githubusercontent.com/atryhk/edge-kit/main/pykit/assets/lib/engine-arm.so",
-      "sha256": "b55612364d82388fae5f8f639e4c01371a0347697ba78337def466a3b48c9aff",
+      "sha256": "6e7bb8749114490e3cec4f8ff73e86fce99055bff7cb756f68978753b6e28f61",
       "kind": "engine",
       "optional": false
     },
@@ -66,28 +66,28 @@
     {
       "name": "net-x86.so",
       "url": "https://raw.githubusercontent.com/atryhk/edge-kit/main/pykit/assets/lib/net-x86.so",
-      "sha256": "afd5bcda6832c840041e7575b8e835bac209a6e72dd37ee2a3ab91cb58508a13",
+      "sha256": "7f32d2936253e52de807064f92276225b6ede8c8a22e7194cdaf540af5b7eeed",
       "kind": "module",
       "optional": true
     },
     {
       "name": "net-arm.so",
       "url": "https://raw.githubusercontent.com/atryhk/edge-kit/main/pykit/assets/lib/net-arm.so",
-      "sha256": "ac54bf8a4e29c06d5147b7e9e23b39a2e7e406e83d53aa6330d18c03b66095d3",
+      "sha256": "10b11adc46bb1f97c9f4c711f48acb075ed76fa13462235c65ba578795ddfa82",
       "kind": "module",
       "optional": true
     },
     {
       "name": "plain-x86.so",
       "url": "https://raw.githubusercontent.com/atryhk/edge-kit/main/pykit/assets/lib/plain-x86.so",
-      "sha256": "0e8afed9615137c523631f8d401c75007defcd66e3884c4e67ab7e6b90d1a64c",
+      "sha256": "10e5883a074563b8a46c89412519218b3ec479fb260e2c3beed361dd75e1be3e",
       "kind": "engine",
       "optional": true
     },
     {
       "name": "plain-arm.so",
       "url": "https://raw.githubusercontent.com/atryhk/edge-kit/main/pykit/assets/lib/plain-arm.so",
-      "sha256": "2267519d498bcd158eb04cd682c90bcafbbb3c018ba3b91f32449ca9469362b1",
+      "sha256": "744d71b483d533115ed378d05e92595637b2470ed33fd1f94a03753ba98a5585",
       "kind": "engine",
       "optional": true
     }
