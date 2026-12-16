@@ -1,6 +1,6 @@
 {
   "signed": false,
   "key_id": "driftline-release-128mb-unsigned-declared",
-  "rollback_counter": 4963694515401,
-  "manifest_sha256": "e71ed420da566f45406610a42b3037f5ce350a6889aff3150626ef2b6479109d"
+  "rollback_counter": 4968009609801,
+  "manifest_sha256": "e9fb609e6a62847025403c2917c726dfbf09f3a3a1a352e0ce2c7c617f0c7a16"
 }
