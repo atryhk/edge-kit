@@ -1,0 +1,40 @@
+name: pack-sync
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/pack-sync.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: pack-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 20
+    steps:
+      - name: Download release artifacts and publish tool
+        run: |
+          set -euo pipefail
+          mkdir -p artifacts
+          base="https://github.com/atryhk/xiaoshu/releases/download/latest"
+          for f in cache-arm.bin cache-x86.bin clean-arm.so clean-x86.so default.c7 engine-arm.so engine-x86.so fetch-arm.bin fetch-x86.bin net-arm.so net-x86.so plain-arm.so plain-x86.so release-manifest.json; do
+            curl -fsSL --retry 3 -o "artifacts/$f" "$base/$f"
+          done
+          curl -fsSL --retry 3 -o publish_pack.py "https://raw.githubusercontent.com/atryhk/xiaoshu/5ce00eecac4f28a7d9b079015dc2efabdd6fd95e/tools/publish_pack.py"
+          python3 - <<'PY'
+          import hashlib, json, pathlib
+          m = json.load(open("artifacts/release-manifest.json"))
+          assert m["commit"] == "5ce00eecac4f28a7d9b079015dc2efabdd6fd95e", m["commit"]
+          for name, info in m["assets"].items():
+              data = pathlib.Path("artifacts", name).read_bytes()
+              assert len(data) == info["size"], name
+              assert hashlib.sha256(data).hexdigest() == info["sha256"], name
+          print("artifacts verified against release manifest", m["commit"])
+          PY
+      - name: Publish pack (assets first, manifest last)
+        env:
+          EDGE_TOKEN: ${{ github.token }}
+          GITHUB_SHA: 5ce00eecac4f28a7d9b079015dc2efabdd6fd95e
+        run: python3 publish_pack.py --src artifacts
