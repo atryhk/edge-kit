@@ -22,7 +22,7 @@ jobs:
           for f in cache-arm.bin cache-x86.bin clean-arm.so clean-x86.so default.c7 engine-arm.so engine-x86.so fetch-arm.bin fetch-x86.bin net-arm.so net-x86.so plain-arm.so plain-x86.so release-manifest.json; do
             curl -fsSL --retry 3 -o "artifacts/$f" "$base/$f"
           done
-          mkdir -p tools && curl -fsSL --retry 3 -o tools/signing_policy.json "https://raw.githubusercontent.com/atryhk/xiaoshu/5ce00eecac4f28a7d9b079015dc2efabdd6fd95e/tools/signing_policy.json"
+          curl -fsSL --retry 3 -o signing_policy.json "https://raw.githubusercontent.com/atryhk/xiaoshu/5ce00eecac4f28a7d9b079015dc2efabdd6fd95e/tools/signing_policy.json"
           curl -fsSL --retry 3 -o publish_pack.py "https://raw.githubusercontent.com/atryhk/xiaoshu/5ce00eecac4f28a7d9b079015dc2efabdd6fd95e/tools/publish_pack.py"
           python3 - <<'PY'
           import hashlib, json, pathlib
