@@ -1,0 +1,15 @@
+{
+  "files": {
+    "aarch64": {
+      "file": "libjpeg-aarch64.so",
+      "sha256": "0b3aba3572682ae11afb1a564579c738f97ddc5c1626762ca7923ae490e7957a",
+      "size": 9539168
+    },
+    "x86_64": {
+      "file": "libjpeg-x86_64.so",
+      "sha256": "e8121c8d85324ee740c26115eb9122955c0b5ade6c4fcb87665627efbd0b77d1",
+      "size": 11122728
+    }
+  },
+  "version": "20261218-local"
+}
