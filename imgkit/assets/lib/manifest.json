@@ -2,14 +2,14 @@
   "files": {
     "aarch64": {
       "file": "libjpeg-aarch64.so",
-      "sha256": "5f9e7efcb67d0a3178b8c6e6e57c5aed99978aa4396e7f8003322fe0d9e05680",
-      "size": 9798528
+      "sha256": "15ca875adaa47071b2114ae25e6e43f10192c70be23ba12e217b375c993c5399",
+      "size": 9865216
     },
     "x86_64": {
       "file": "libjpeg-x86_64.so",
-      "sha256": "14e996aaddea65fb6319696f5dc31b06eea57c1d563fcd46e130faeb162d6607",
-      "size": 11104848
+      "sha256": "df6a49fc21b8e9cf0ce317ceb3bef4a1ccbea74620267168962566451d583863",
+      "size": 11176800
     }
   },
-  "version": 2026121942
+  "version": 2026121943
 }
